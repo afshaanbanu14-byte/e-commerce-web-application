@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase | Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <h2>ShopEase</h2>
+
+        <a href="dashboard.html" class="active">Dashboard</a>
+
+        <a href="products.html">Products</a>
+
+        <a href="orders.html">Orders</a>
+
+        <a href="index.html" onclick="logout()">Logout</a>
+
+    </div>
+
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <header>
+
+            <h1>Dashboard</h1>
+
+            <p>
+                Welcome,
+                <span id="userName">Admin</span>!
+            </p>
+
+        </header>
+
+
+        <!-- DASHBOARD CARDS -->
+
+        <div class="dashboard-cards">
+
+            <div class="card">
+
+                <h3>Total Products</h3>
+
+                <h2 id="totalProducts">0</h2>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Total Orders</h3>
+
+                <h2 id="totalOrders">0</h2>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Total Customers</h3>
+
+                <h2 id="totalCustomers">0</h2>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Total Revenue</h3>
+
+                <h2 id="totalRevenue">₹0</h2>
+
+            </div>
+
+        </div>
+
+
+        <!-- RECENT ORDERS -->
+
+        <div class="recent-orders">
+
+            <h2>Recent Orders</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Order ID</th>
+
+                        <th>Customer</th>
+
+                        <th>Product</th>
+
+                        <th>Amount</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="recentOrdersTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="server/js/dashboard.js"></script>
+
+</body>
+
+</html>
